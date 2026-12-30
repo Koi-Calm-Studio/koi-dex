@@ -168,7 +168,6 @@ Neon free tier fits this trivially; assets stay static in `public/assets/` in bo
 
 Six screens, set in the real brand (Pally embedded, actual palette, band + chunky button), v3 with the game concepts removed (no rarity, tiers, or glow; variety-family filter chips; a breeding strip on the detail page):
 
-- Artifact (shareable): https://claude.ai/code/artifact/18f4ca89-b3c3-43b8-9e2c-9e8d245bd7b7
 - Repo copy: `docs/wireframes.html` (open in any browser)
 
 ## GitHub

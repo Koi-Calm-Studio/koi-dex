@@ -7,8 +7,7 @@
 
 A third, related gap found while auditing: the breeding text names six parents the site cannot show (Magoi, Kigoi, Soragoi, Nezu Ogon, German mirror carp, and a clumsy "line-bred metallic offspring" phrase). The redesign absorbs them as ancestor nodes rather than leaving them as dead text.
 
-Wireframes: `docs/wireframes-redesign.html`, also at
-https://claude.ai/code/artifact/8eb464a2-7c44-47ac-94db-439727725d0a
+Wireframes: `docs/wireframes-redesign.html`
 
 ## Breeding guide (`/breeding`), five blocks
 
